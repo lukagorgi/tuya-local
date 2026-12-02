@@ -3,6 +3,9 @@ products:
   - id: ljrmmds82n6kln4u
     manufacturer: Silvercrest
     model: SSVSS 1200 A1
+  - id: d0cwhjq3bkb1gvbf
+    manufacturer: Klarstein
+    model: Quickstick Smart
 entities:
   - entity: climate
     dps:
@@ -28,6 +31,18 @@ entities:
             icon: "mdi:pot-steam"
             icon_priority: 2
           - dps_val: complete
+            value: idle
+            icon: "mdi:pot"
+            icon_priority: 2
+          - dps_val: Stop
+            value: "off"
+            icon: "mdi:pot-outline"
+            icon_priority: 2
+          - dps_val: Working
+            value: heating
+            icon: "mdi:pot-steam"
+            icon_priority: 2
+          - dps_val: Keepwarm
             value: idle
             icon: "mdi:pot"
             icon_priority: 2
